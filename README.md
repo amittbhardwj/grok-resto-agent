@@ -1,5 +1,7 @@
 # Café Lumen — bilingual restaurant ordering agent with xAI Grok
 
+[![ci](https://github.com/amittbhardwj/grok-resto-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/amittbhardwj/grok-resto-agent/actions/workflows/ci.yml)
+
 A working, open-source demo of a restaurant ordering agent that takes orders in
 **French or English**, uses **Grok function calling** to read the menu, modify a
 cart, enforce **allergy guardrails**, confirm a total, and drop the ticket into a
