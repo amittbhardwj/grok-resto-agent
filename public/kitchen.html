@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Café Lumen · Cuisine / Kitchen</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👨‍🍳</text></svg>" />
+</head>
+<body class="kitchen">
+  <div class="kitchen-wrap">
+    <header class="kitchen-head">
+      <div>
+        <h1 id="k-title">Café Lumen · Cuisine</h1>
+        <p id="k-sub">Tickets en direct · mise à jour automatique</p>
+      </div>
+      <div class="kitchen-actions">
+        <span class="badge" id="k-provider">…</span>
+        <span class="badge" id="k-clock">—</span>
+        <button class="lang-toggle" id="k-lang" type="button">EN</button>
+        <a class="ghost-link" href="/" id="k-chat">← Commande</a>
+      </div>
+    </header>
+    <div class="board">
+      <section class="column"><h2><span data-col="new">Nouvelles</span><span id="count-new">0</span></h2><div id="col-new"></div></section>
+      <section class="column"><h2><span data-col="preparing">En préparation</span><span id="count-preparing">0</span></h2><div id="col-preparing"></div></section>
+      <section class="column"><h2><span data-col="ready">Prêtes</span><span id="count-ready">0</span></h2><div id="col-ready"></div></section>
+    </div>
+  </div>
+  <script type="module" src="/kitchen.js"></script>
+</body>
+</html>

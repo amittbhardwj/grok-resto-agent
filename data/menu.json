@@ -1,0 +1,346 @@
+{
+  "restaurant": {
+    "id": "cafe-lumen",
+    "name": "Café Lumen",
+    "tagline_fr": "Bistro de quartier · démo fictive",
+    "tagline_en": "Neighbourhood bistro · fictional demo",
+    "currency": "CAD",
+    "locale_fr": "fr-CA",
+    "locale_en": "en-CA",
+    "address": "1234 rue Fictive, Montréal"
+  },
+  "allergens": [
+    { "id": "gluten", "name_fr": "gluten", "name_en": "gluten" },
+    { "id": "dairy", "name_fr": "produits laitiers", "name_en": "dairy" },
+    { "id": "eggs", "name_fr": "œufs", "name_en": "eggs" },
+    { "id": "nuts", "name_fr": "noix", "name_en": "tree nuts" },
+    { "id": "peanuts", "name_fr": "arachides", "name_en": "peanuts" },
+    { "id": "soy", "name_fr": "soya", "name_en": "soy" },
+    { "id": "sesame", "name_fr": "sésame", "name_en": "sesame" },
+    { "id": "fish", "name_fr": "poisson", "name_en": "fish" },
+    { "id": "shellfish", "name_fr": "fruits de mer", "name_en": "shellfish" },
+    { "id": "mustard", "name_fr": "moutarde", "name_en": "mustard" },
+    { "id": "sulphites", "name_fr": "sulfites", "name_en": "sulphites" },
+    { "id": "celery", "name_fr": "céleri", "name_en": "celery" }
+  ],
+  "categories": [
+    { "id": "starters", "name_fr": "Entrées", "name_en": "Starters" },
+    { "id": "mains", "name_fr": "Plats", "name_en": "Mains" },
+    { "id": "desserts", "name_fr": "Desserts", "name_en": "Desserts" },
+    { "id": "drinks", "name_fr": "Boissons", "name_en": "Drinks" }
+  ],
+  "modifier_groups": {
+    "cook": {
+      "name_fr": "Cuisson",
+      "name_en": "Cooking level",
+      "type": "single",
+      "options": [
+        { "id": "medium-rare", "name_fr": "saignant", "name_en": "medium rare", "price_delta_cents": 0, "allergens": [] },
+        { "id": "medium", "name_fr": "à point", "name_en": "medium", "price_delta_cents": 0, "allergens": [] },
+        { "id": "well-done", "name_fr": "bien cuit", "name_en": "well done", "price_delta_cents": 0, "allergens": [] }
+      ]
+    },
+    "spice": {
+      "name_fr": "Niveau de piquant",
+      "name_en": "Spice level",
+      "type": "single",
+      "options": [
+        { "id": "mild", "name_fr": "doux", "name_en": "mild", "price_delta_cents": 0, "allergens": [] },
+        { "id": "medium-spice", "name_fr": "moyen", "name_en": "medium", "price_delta_cents": 0, "allergens": [] },
+        { "id": "hot", "name_fr": "fort", "name_en": "hot", "price_delta_cents": 0, "allergens": [] }
+      ]
+    },
+    "extras": {
+      "name_fr": "Extras",
+      "name_en": "Extras",
+      "type": "multi",
+      "options": [
+        { "id": "extra-cheese", "name_fr": "extra fromage", "name_en": "extra cheese", "price_delta_cents": 150, "allergens": ["dairy"] },
+        { "id": "extra-sauce", "name_fr": "extra sauce", "name_en": "extra sauce", "price_delta_cents": 75, "allergens": [] },
+        { "id": "bacon", "name_fr": "bacon", "name_en": "bacon", "price_delta_cents": 250, "allergens": [] },
+        { "id": "avocado", "name_fr": "avocat", "name_en": "avocado", "price_delta_cents": 200, "allergens": [] },
+        { "id": "extra-patty", "name_fr": "galette supplémentaire", "name_en": "extra patty", "price_delta_cents": 450, "allergens": ["gluten", "dairy", "eggs"] }
+      ]
+    },
+    "sides": {
+      "name_fr": "Accompagnement",
+      "name_en": "Side",
+      "type": "single",
+      "options": [
+        { "id": "fries", "name_fr": "frites maison", "name_en": "house fries", "price_delta_cents": 0, "allergens": [] },
+        { "id": "salad", "name_fr": "salade verte", "name_en": "green salad", "price_delta_cents": 100, "allergens": ["mustard"] },
+        { "id": "soup", "name_fr": "soupe du jour", "name_en": "soup of the day", "price_delta_cents": 200, "allergens": ["gluten", "dairy", "celery"] }
+      ]
+    },
+    "milk": {
+      "name_fr": "Lait",
+      "name_en": "Milk",
+      "type": "single",
+      "options": [
+        { "id": "regular-milk", "name_fr": "lait régulier", "name_en": "regular milk", "price_delta_cents": 0, "allergens": ["dairy"] },
+        { "id": "oat-milk", "name_fr": "lait d'avoine", "name_en": "oat milk", "price_delta_cents": 75, "allergens": [] },
+        { "id": "soy-milk", "name_fr": "lait de soya", "name_en": "soy milk", "price_delta_cents": 75, "allergens": ["soy"] }
+      ]
+    },
+    "remove": {
+      "name_fr": "Sans",
+      "name_en": "Remove",
+      "type": "multi",
+      "options": [
+        { "id": "no-onion", "name_fr": "sans oignon", "name_en": "no onion", "price_delta_cents": 0, "allergens": [] },
+        { "id": "no-cheese", "name_fr": "sans fromage", "name_en": "no cheese", "price_delta_cents": 0, "allergens": [] },
+        { "id": "no-mayo", "name_fr": "sans mayo", "name_en": "no mayo", "price_delta_cents": 0, "allergens": [] },
+        { "id": "no-pickles", "name_fr": "sans cornichons", "name_en": "no pickles", "price_delta_cents": 0, "allergens": [] }
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "soupe-legumes",
+      "category": "starters",
+      "name_fr": "Velouté de légumes du jour",
+      "name_en": "Soup of the day",
+      "desc_fr": "Légumes de saison, crème de coco, huile d'herbes.",
+      "desc_en": "Seasonal vegetables, coconut cream, herb oil.",
+      "price_cents": 950,
+      "allergens": ["celery"],
+      "tags": ["vegan", "gluten_free"],
+      "modifier_groups": [],
+      "keywords": ["soupe", "soup", "velouté", "veloute", "légumes", "legumes", "vegetable", "du jour"]
+    },
+    {
+      "id": "salade-betteraves",
+      "category": "starters",
+      "name_fr": "Salade de betteraves et chèvre",
+      "name_en": "Beet and goat cheese salad",
+      "desc_fr": "Betteraves rôties, chèvre frais, noix, vinaigrette à l'érable.",
+      "desc_en": "Roasted beets, fresh goat cheese, walnuts, maple vinaigrette.",
+      "price_cents": 1400,
+      "allergens": ["dairy", "nuts", "mustard"],
+      "tags": ["vegetarian", "gluten_free"],
+      "modifier_groups": [],
+      "keywords": ["salade", "salad", "betterave", "beet", "chèvre", "chevre", "goat", "noix", "walnut"]
+    },
+    {
+      "id": "tartare-saumon",
+      "category": "starters",
+      "name_fr": "Tartare de saumon",
+      "name_en": "Salmon tartare",
+      "desc_fr": "Saumon frais, câpres, échalotes, croustilles de pommes de terre.",
+      "desc_en": "Fresh salmon, capers, shallots, potato crisps.",
+      "price_cents": 1700,
+      "allergens": ["fish", "mustard", "eggs"],
+      "tags": ["gluten_free"],
+      "modifier_groups": [],
+      "keywords": ["tartare", "saumon", "salmon", "cru", "raw", "poisson", "fish"]
+    },
+    {
+      "id": "ailes-erable",
+      "category": "starters",
+      "name_fr": "Ailes de poulet érable-piment",
+      "name_en": "Maple-chili chicken wings",
+      "desc_fr": "Ailes croustillantes, glaçage érable et piment, sésame.",
+      "desc_en": "Crispy wings, maple-chili glaze, sesame.",
+      "price_cents": 1500,
+      "allergens": ["soy", "sesame"],
+      "tags": ["gluten_free"],
+      "modifier_groups": ["spice", "extras"],
+      "keywords": ["ailes", "wings", "poulet", "chicken", "érable", "erable", "maple", "piment", "chili"]
+    },
+    {
+      "id": "croquettes-fromage",
+      "category": "starters",
+      "name_fr": "Croquettes de fromage en grains",
+      "name_en": "Cheese curd croquettes",
+      "desc_fr": "Fromage en grains pané, mayo fumée, citron.",
+      "desc_en": "Breaded cheese curds, smoked mayo, lemon.",
+      "price_cents": 1150,
+      "allergens": ["gluten", "dairy", "eggs", "mustard"],
+      "tags": ["vegetarian"],
+      "modifier_groups": [],
+      "keywords": ["croquettes", "croquette", "fromage", "cheese", "curd", "grains", "frit", "fried"]
+    },
+    {
+      "id": "burger-lumen",
+      "category": "mains",
+      "name_fr": "Burger Lumen",
+      "name_en": "Lumen burger",
+      "desc_fr": "Bœuf haché, cheddar vieilli, oignons confits, cornichons, mayo maison, frites.",
+      "desc_en": "Ground beef, aged cheddar, caramelized onions, pickles, house mayo, fries.",
+      "price_cents": 2100,
+      "allergens": ["gluten", "dairy", "eggs", "mustard", "sesame"],
+      "tags": [],
+      "modifier_groups": ["cook", "extras", "spice", "remove"],
+      "keywords": ["burger", "hamburger", "bœuf", "boeuf", "beef", "cheddar", "cheeseburger", "frites", "fries"]
+    },
+    {
+      "id": "poulet-roti",
+      "category": "mains",
+      "name_fr": "Demi-poulet rôti aux herbes",
+      "name_en": "Herb-roasted half chicken",
+      "desc_fr": "Poulet de grain, jus au thym, purée de pommes de terre, légumes racines.",
+      "desc_en": "Grain-fed chicken, thyme jus, mashed potatoes, root vegetables.",
+      "price_cents": 2800,
+      "allergens": ["dairy"],
+      "tags": ["gluten_free"],
+      "modifier_groups": ["extras"],
+      "keywords": ["poulet", "chicken", "rôti", "roti", "roast", "demi-poulet", "purée", "puree", "thym"]
+    },
+    {
+      "id": "saumon-erable",
+      "category": "mains",
+      "name_fr": "Saumon laqué à l'érable",
+      "name_en": "Maple-glazed salmon",
+      "desc_fr": "Saumon, riz sauvage, haricots verts, glaçage érable-soya.",
+      "desc_en": "Salmon, wild rice, green beans, maple-soy glaze.",
+      "price_cents": 3100,
+      "allergens": ["fish", "soy", "gluten"],
+      "tags": [],
+      "modifier_groups": ["sides"],
+      "keywords": ["saumon", "salmon", "poisson", "fish", "érable", "erable", "riz", "rice"]
+    },
+    {
+      "id": "risotto-champignons",
+      "category": "mains",
+      "name_fr": "Risotto aux champignons sauvages",
+      "name_en": "Wild mushroom risotto",
+      "desc_fr": "Riz arborio, champignons du Québec, parmesan, huile de truffe.",
+      "desc_en": "Arborio rice, Québec mushrooms, parmesan, truffle oil.",
+      "price_cents": 2600,
+      "allergens": ["dairy", "sulphites"],
+      "tags": ["vegetarian", "gluten_free"],
+      "modifier_groups": ["extras"],
+      "keywords": ["risotto", "champignons", "mushroom", "riz", "rice", "parmesan", "truffe", "truffle"]
+    },
+    {
+      "id": "curry-pois-chiches",
+      "category": "mains",
+      "name_fr": "Curry de pois chiches au lait de coco",
+      "name_en": "Coconut chickpea curry",
+      "desc_fr": "Pois chiches, légumes de saison, lait de coco, arachides grillées, riz basmati.",
+      "desc_en": "Chickpeas, seasonal vegetables, coconut milk, toasted peanuts, basmati rice.",
+      "price_cents": 2400,
+      "allergens": ["peanuts"],
+      "tags": ["vegan", "gluten_free"],
+      "modifier_groups": ["spice"],
+      "keywords": ["curry", "pois chiches", "chickpea", "chickpeas", "végétarien", "vegetarian", "vegan", "coco", "coconut", "arachides", "peanuts"]
+    },
+    {
+      "id": "poutine-lumen",
+      "category": "mains",
+      "name_fr": "Poutine Lumen",
+      "name_en": "Lumen poutine",
+      "desc_fr": "Frites maison, fromage en grains, sauce brune, porc effiloché.",
+      "desc_en": "House fries, cheese curds, brown gravy, pulled pork.",
+      "price_cents": 1900,
+      "allergens": ["gluten", "dairy", "soy"],
+      "tags": [],
+      "modifier_groups": ["extras"],
+      "keywords": ["poutine", "frites", "fries", "fromage", "cheese", "porc", "pork", "sauce", "gravy"]
+    },
+    {
+      "id": "steak-frites",
+      "category": "mains",
+      "name_fr": "Steak frites",
+      "name_en": "Steak frites",
+      "desc_fr": "Bavette de bœuf, beurre aux herbes, frites maison.",
+      "desc_en": "Beef flank steak, herb butter, house fries.",
+      "price_cents": 3400,
+      "allergens": ["dairy"],
+      "tags": ["gluten_free"],
+      "modifier_groups": ["cook", "extras", "sides"],
+      "keywords": ["steak", "bœuf", "boeuf", "beef", "bavette", "frites", "fries", "viande", "meat"]
+    },
+    {
+      "id": "pouding-chomeur",
+      "category": "desserts",
+      "name_fr": "Pouding chômeur",
+      "name_en": "Maple pudding cake",
+      "desc_fr": "Gâteau moelleux, sirop d'érable chaud, crème glacée vanille.",
+      "desc_en": "Soft cake, warm maple syrup, vanilla ice cream.",
+      "price_cents": 1000,
+      "allergens": ["gluten", "dairy", "eggs"],
+      "tags": ["vegetarian"],
+      "modifier_groups": [],
+      "keywords": ["pouding", "pudding", "chômeur", "chomeur", "érable", "maple", "gâteau", "cake", "dessert"]
+    },
+    {
+      "id": "mousse-chocolat",
+      "category": "desserts",
+      "name_fr": "Mousse au chocolat noir",
+      "name_en": "Dark chocolate mousse",
+      "desc_fr": "Chocolat noir 70 %, fleur de sel, sans farine.",
+      "desc_en": "70% dark chocolate, fleur de sel, flourless.",
+      "price_cents": 1000,
+      "allergens": ["dairy", "eggs"],
+      "tags": ["vegetarian", "gluten_free"],
+      "modifier_groups": [],
+      "keywords": ["mousse", "chocolat", "chocolate", "dessert", "noir", "dark"]
+    },
+    {
+      "id": "tarte-sucre",
+      "category": "desserts",
+      "name_fr": "Tarte au sucre",
+      "name_en": "Sugar pie",
+      "desc_fr": "Tarte traditionnelle, crème fouettée, pacanes.",
+      "desc_en": "Traditional sugar pie, whipped cream, pecans.",
+      "price_cents": 900,
+      "allergens": ["gluten", "dairy", "eggs", "nuts"],
+      "tags": ["vegetarian"],
+      "modifier_groups": [],
+      "keywords": ["tarte", "pie", "sucre", "sugar", "pacane", "pecan", "dessert"]
+    },
+    {
+      "id": "limonade-camerise",
+      "category": "drinks",
+      "name_fr": "Limonade maison à la camerise",
+      "name_en": "House haskap lemonade",
+      "desc_fr": "Citron pressé, camerises du Québec, eau pétillante. Sans alcool.",
+      "desc_en": "Fresh lemon, Québec haskap berries, sparkling water. Alcohol-free.",
+      "price_cents": 600,
+      "allergens": [],
+      "tags": ["vegan", "gluten_free"],
+      "modifier_groups": [],
+      "keywords": ["limonade", "lemonade", "camerise", "haskap", "citron", "lemon", "boisson", "drink", "sans alcool"]
+    },
+    {
+      "id": "cafe-filtre",
+      "category": "drinks",
+      "name_fr": "Café filtre",
+      "name_en": "Drip coffee",
+      "desc_fr": "Café de spécialité, torréfaction locale.",
+      "desc_en": "Specialty coffee, locally roasted.",
+      "price_cents": 350,
+      "allergens": [],
+      "tags": ["vegan", "gluten_free"],
+      "modifier_groups": ["milk"],
+      "keywords": ["café", "cafe", "coffee", "filtre", "drip", "espresso"]
+    },
+    {
+      "id": "the-vert",
+      "category": "drinks",
+      "name_fr": "Thé vert",
+      "name_en": "Green tea",
+      "desc_fr": "Thé vert japonais, eau chaude.",
+      "desc_en": "Japanese green tea, hot water.",
+      "price_cents": 400,
+      "allergens": [],
+      "tags": ["vegan", "gluten_free"],
+      "modifier_groups": [],
+      "keywords": ["thé", "the", "tea", "vert", "green"]
+    },
+    {
+      "id": "biere-blonde",
+      "category": "drinks",
+      "name_fr": "Bière blonde de microbrasserie",
+      "name_en": "Local craft blonde ale",
+      "desc_fr": "Bière blonde québécoise en fût, 5 % alc./vol. 18 ans et plus.",
+      "desc_en": "Québec blonde ale on tap, 5% ABV. 18+.",
+      "price_cents": 900,
+      "allergens": ["gluten"],
+      "tags": ["vegetarian"],
+      "modifier_groups": [],
+      "keywords": ["bière", "biere", "beer", "blonde", "ale", "pinte", "pint", "alcool"]
+    }
+  ]
+}

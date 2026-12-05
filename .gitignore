@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.local
+.env.*.local
+data/orders.jsonl
+data/*.tmp
+docs/screenshots/*.mp4
+*.log
+.DS_Store
+.tmp-tests/
+coverage/
+.nyc_output/

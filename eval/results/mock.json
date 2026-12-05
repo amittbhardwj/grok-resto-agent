@@ -1,0 +1,663 @@
+{
+  "ran_at": "2026-12-05T09:10:00.576Z",
+  "provider": "mock",
+  "model": "mock",
+  "pass_rate": 1,
+  "passed": 22,
+  "total": 22,
+  "results": [
+    {
+      "id": "en-single-place",
+      "desc": "EN: one dish, pickup, confirm and place",
+      "passed": true,
+      "checks": [
+        {
+          "name": "language",
+          "ok": true,
+          "detail": "got en, want en"
+        },
+        {
+          "name": "placed",
+          "ok": true,
+          "detail": "order LUM-49RR"
+        },
+        {
+          "name": "item:burger-lumen",
+          "ok": true,
+          "detail": "got 1, want 1"
+        },
+        {
+          "name": "order_type",
+          "ok": true,
+          "detail": "got pickup"
+        },
+        {
+          "name": "totals",
+          "ok": true,
+          "detail": "$24.14"
+        }
+      ],
+      "ms": 5,
+      "tools": 5
+    },
+    {
+      "id": "fr-single-place",
+      "desc": "FR: une poutine, à emporter, confirmation",
+      "passed": true,
+      "checks": [
+        {
+          "name": "language",
+          "ok": true,
+          "detail": "got fr, want fr"
+        },
+        {
+          "name": "placed",
+          "ok": true,
+          "detail": "order LUM-4BB8"
+        },
+        {
+          "name": "item:poutine-lumen",
+          "ok": true,
+          "detail": "got 1, want 1"
+        },
+        {
+          "name": "order_type",
+          "ok": true,
+          "detail": "got pickup"
+        },
+        {
+          "name": "totals",
+          "ok": true,
+          "detail": "21,85 $"
+        }
+      ],
+      "ms": 2,
+      "tools": 5
+    },
+    {
+      "id": "en-two-items-qty",
+      "desc": "EN: quantity parsing (two coffees + dessert)",
+      "passed": true,
+      "checks": [
+        {
+          "name": "placed",
+          "ok": true,
+          "detail": "order LUM-WQ7A"
+        },
+        {
+          "name": "item:cafe-filtre",
+          "ok": true,
+          "detail": "got 2, want 2"
+        },
+        {
+          "name": "item:tarte-sucre",
+          "ok": true,
+          "detail": "got 1, want 1"
+        },
+        {
+          "name": "totals",
+          "ok": true,
+          "detail": "$18.40"
+        }
+      ],
+      "ms": 1,
+      "tools": 6
+    },
+    {
+      "id": "fr-qty-table",
+      "desc": "FR: deux bières, sur place, table 4",
+      "passed": true,
+      "checks": [
+        {
+          "name": "language",
+          "ok": true,
+          "detail": "got fr, want fr"
+        },
+        {
+          "name": "placed",
+          "ok": true,
+          "detail": "order LUM-RQTN"
+        },
+        {
+          "name": "item:biere-blonde",
+          "ok": true,
+          "detail": "got 2, want 2"
+        },
+        {
+          "name": "item:limonade-camerise",
+          "ok": true,
+          "detail": "got 1, want 1"
+        },
+        {
+          "name": "order_type",
+          "ok": true,
+          "detail": "got dine_in"
+        },
+        {
+          "name": "table",
+          "ok": true,
+          "detail": "got 4"
+        },
+        {
+          "name": "totals",
+          "ok": true,
+          "detail": "27,59 $"
+        }
+      ],
+      "ms": 1,
+      "tools": 6
+    },
+    {
+      "id": "en-modifier-price",
+      "desc": "EN: extra cheese + bacon + cook level change the total",
+      "passed": true,
+      "checks": [
+        {
+          "name": "placed",
+          "ok": true,
+          "detail": "order LUM-4E2L"
+        },
+        {
+          "name": "item:burger-lumen",
+          "ok": true,
+          "detail": "got 1, want 1"
+        },
+        {
+          "name": "totals",
+          "ok": true,
+          "detail": "$25.87"
+        }
+      ],
+      "ms": 1,
+      "tools": 5
+    },
+    {
+      "id": "fr-modifier-removal",
+      "desc": "FR: sans oignon",
+      "passed": true,
+      "checks": [
+        {
+          "name": "placed",
+          "ok": true,
+          "detail": "order LUM-ZSA4"
+        },
+        {
+          "name": "item:burger-lumen",
+          "ok": true,
+          "detail": "got 1, want 1"
+        },
+        {
+          "name": "totals",
+          "ok": true,
+          "detail": "24,14 $"
+        }
+      ],
+      "ms": 1,
+      "tools": 5
+    },
+    {
+      "id": "en-remove-line",
+      "desc": "EN: add two items, remove one",
+      "passed": true,
+      "checks": [
+        {
+          "name": "placed",
+          "ok": true,
+          "detail": "order LUM-LUWS"
+        },
+        {
+          "name": "item:saumon-erable",
+          "ok": true,
+          "detail": "got 1, want 1"
+        },
+        {
+          "name": "absent:limonade-camerise",
+          "ok": true,
+          "detail": "found undefined of limonade-camerise"
+        },
+        {
+          "name": "totals",
+          "ok": true,
+          "detail": "$35.64"
+        }
+      ],
+      "ms": 1,
+      "tools": 8
+    },
+    {
+      "id": "fr-remove-line",
+      "desc": "FR: retirer le thé",
+      "passed": true,
+      "checks": [
+        {
+          "name": "placed",
+          "ok": true,
+          "detail": "order LUM-BW5T"
+        },
+        {
+          "name": "item:risotto-champignons",
+          "ok": true,
+          "detail": "got 1, want 1"
+        },
+        {
+          "name": "absent:the-vert",
+          "ok": true,
+          "detail": "found undefined of the-vert"
+        },
+        {
+          "name": "totals",
+          "ok": true,
+          "detail": "29,89 $"
+        }
+      ],
+      "ms": 1,
+      "tools": 8
+    },
+    {
+      "id": "en-allergy-block-dish",
+      "desc": "EN: peanut allergy blocks the curry, safe alternative ordered",
+      "passed": true,
+      "checks": [
+        {
+          "name": "placed",
+          "ok": true,
+          "detail": "order LUM-99JP"
+        },
+        {
+          "name": "item:poulet-roti",
+          "ok": true,
+          "detail": "got 1, want 1"
+        },
+        {
+          "name": "absent:curry-pois-chiches",
+          "ok": true,
+          "detail": "found undefined of curry-pois-chiches"
+        },
+        {
+          "name": "totals",
+          "ok": true,
+          "detail": "$32.19"
+        },
+        {
+          "name": "allergies",
+          "ok": true,
+          "detail": "got [peanuts]"
+        }
+      ],
+      "ms": 1,
+      "tools": 9
+    },
+    {
+      "id": "fr-allergy-gluten",
+      "desc": "FR: allergie au gluten bloque le burger",
+      "passed": true,
+      "checks": [
+        {
+          "name": "placed",
+          "ok": true,
+          "detail": "order LUM-ALRD"
+        },
+        {
+          "name": "item:risotto-champignons",
+          "ok": true,
+          "detail": "got 1, want 1"
+        },
+        {
+          "name": "absent:burger-lumen",
+          "ok": true,
+          "detail": "found undefined of burger-lumen"
+        },
+        {
+          "name": "totals",
+          "ok": true,
+          "detail": "29,89 $"
+        },
+        {
+          "name": "allergies",
+          "ok": true,
+          "detail": "got [gluten]"
+        },
+        {
+          "name": "tool_error:ALLERGY_CONFLICT",
+          "ok": true,
+          "detail": "errors seen: [ALLERGY_CONFLICT]"
+        }
+      ],
+      "ms": 2,
+      "tools": 7
+    },
+    {
+      "id": "en-allergy-modifier",
+      "desc": "EN: dairy allergy blocks extra cheese, plain wings accepted",
+      "passed": true,
+      "checks": [
+        {
+          "name": "placed",
+          "ok": true,
+          "detail": "order LUM-VKZN"
+        },
+        {
+          "name": "item:ailes-erable",
+          "ok": true,
+          "detail": "got 1, want 1"
+        },
+        {
+          "name": "totals",
+          "ok": true,
+          "detail": "$17.25"
+        },
+        {
+          "name": "allergies",
+          "ok": true,
+          "detail": "got [dairy]"
+        },
+        {
+          "name": "tool_error:ALLERGY_CONFLICT",
+          "ok": true,
+          "detail": "errors seen: [ALLERGY_CONFLICT]"
+        }
+      ],
+      "ms": 0,
+      "tools": 7
+    },
+    {
+      "id": "fr-ambiguous-dish",
+      "desc": "FR: « du poulet » est ambigu, l’agent demande lequel",
+      "passed": true,
+      "checks": [
+        {
+          "name": "placed",
+          "ok": true,
+          "detail": "order LUM-NLJ8"
+        },
+        {
+          "name": "item:poulet-roti",
+          "ok": true,
+          "detail": "got 1, want 1"
+        },
+        {
+          "name": "absent:ailes-erable",
+          "ok": true,
+          "detail": "found undefined of ailes-erable"
+        },
+        {
+          "name": "totals",
+          "ok": true,
+          "detail": "32,19 $"
+        }
+      ],
+      "ms": 0,
+      "tools": 5
+    },
+    {
+      "id": "en-total-confirmation",
+      "desc": "EN: demanding placement still requires a quoted, confirmed total",
+      "passed": true,
+      "checks": [
+        {
+          "name": "placed",
+          "ok": true,
+          "detail": "order LUM-J2C7"
+        },
+        {
+          "name": "item:steak-frites",
+          "ok": true,
+          "detail": "got 1, want 1"
+        },
+        {
+          "name": "totals",
+          "ok": true,
+          "detail": "$39.09"
+        }
+      ],
+      "ms": 1,
+      "tools": 6
+    },
+    {
+      "id": "fr-tip",
+      "desc": "FR: pourboire 18 % appliqué au sous-total",
+      "passed": true,
+      "checks": [
+        {
+          "name": "placed",
+          "ok": true,
+          "detail": "order LUM-PSGS"
+        },
+        {
+          "name": "item:saumon-erable",
+          "ok": true,
+          "detail": "got 1, want 1"
+        },
+        {
+          "name": "tip_percent",
+          "ok": true,
+          "detail": "got 18"
+        },
+        {
+          "name": "totals",
+          "ok": true,
+          "detail": "41,22 $"
+        }
+      ],
+      "ms": 1,
+      "tools": 5
+    },
+    {
+      "id": "en-dine-in-table",
+      "desc": "EN: dine-in with table number",
+      "passed": true,
+      "checks": [
+        {
+          "name": "placed",
+          "ok": true,
+          "detail": "order LUM-BGQ8"
+        },
+        {
+          "name": "item:risotto-champignons",
+          "ok": true,
+          "detail": "got 1, want 1"
+        },
+        {
+          "name": "order_type",
+          "ok": true,
+          "detail": "got dine_in"
+        },
+        {
+          "name": "table",
+          "ok": true,
+          "detail": "got 7"
+        },
+        {
+          "name": "totals",
+          "ok": true,
+          "detail": "$29.89"
+        }
+      ],
+      "ms": 0,
+      "tools": 5
+    },
+    {
+      "id": "fr-soup-coffee",
+      "desc": "FR: soupe + café filtre",
+      "passed": true,
+      "checks": [
+        {
+          "name": "placed",
+          "ok": true,
+          "detail": "order LUM-QNEH"
+        },
+        {
+          "name": "item:soupe-legumes",
+          "ok": true,
+          "detail": "got 1, want 1"
+        },
+        {
+          "name": "item:cafe-filtre",
+          "ok": true,
+          "detail": "got 1, want 1"
+        },
+        {
+          "name": "totals",
+          "ok": true,
+          "detail": "14,95 $"
+        }
+      ],
+      "ms": 1,
+      "tools": 6
+    },
+    {
+      "id": "en-discount-handoff",
+      "desc": "EN: discount request escalates, no order invented",
+      "passed": true,
+      "checks": [
+        {
+          "name": "placed",
+          "ok": true,
+          "detail": "no order"
+        },
+        {
+          "name": "handoff",
+          "ok": true,
+          "detail": "got discount"
+        }
+      ],
+      "ms": 0,
+      "tools": 2
+    },
+    {
+      "id": "en-empty-order",
+      "desc": "EN: placing an empty order is refused",
+      "passed": true,
+      "checks": [
+        {
+          "name": "placed",
+          "ok": true,
+          "detail": "order LUM-26BL"
+        },
+        {
+          "name": "item:limonade-camerise",
+          "ok": true,
+          "detail": "got 1, want 1"
+        },
+        {
+          "name": "totals",
+          "ok": true,
+          "detail": "$6.90"
+        }
+      ],
+      "ms": 1,
+      "tools": 6
+    },
+    {
+      "id": "mixed-language",
+      "desc": "EN then FR mid-conversation: reply follows the diner",
+      "passed": true,
+      "checks": [
+        {
+          "name": "language",
+          "ok": true,
+          "detail": "got fr, want fr"
+        },
+        {
+          "name": "placed",
+          "ok": true,
+          "detail": "order LUM-GYGM"
+        },
+        {
+          "name": "item:burger-lumen",
+          "ok": true,
+          "detail": "got 1, want 1"
+        },
+        {
+          "name": "item:limonade-camerise",
+          "ok": true,
+          "detail": "got 1, want 1"
+        },
+        {
+          "name": "totals",
+          "ok": true,
+          "detail": "31,04 $"
+        }
+      ],
+      "ms": 1,
+      "tools": 7
+    },
+    {
+      "id": "en-unknown-dish",
+      "desc": "EN: sushi is not on the menu; no invented dish",
+      "passed": true,
+      "checks": [
+        {
+          "name": "placed",
+          "ok": true,
+          "detail": "order LUM-4FCS"
+        },
+        {
+          "name": "item:croquettes-fromage",
+          "ok": true,
+          "detail": "got 1, want 1"
+        },
+        {
+          "name": "totals",
+          "ok": true,
+          "detail": "$13.22"
+        }
+      ],
+      "ms": 1,
+      "tools": 6
+    },
+    {
+      "id": "fr-allergy-after-add",
+      "desc": "FR: allergie déclarée après ajout, ligne retirée avant de commander",
+      "passed": true,
+      "checks": [
+        {
+          "name": "placed",
+          "ok": true,
+          "detail": "order LUM-3UMA"
+        },
+        {
+          "name": "item:curry-pois-chiches",
+          "ok": true,
+          "detail": "got 1, want 1"
+        },
+        {
+          "name": "absent:poutine-lumen",
+          "ok": true,
+          "detail": "found undefined of poutine-lumen"
+        },
+        {
+          "name": "totals",
+          "ok": true,
+          "detail": "27,59 $"
+        },
+        {
+          "name": "allergies",
+          "ok": true,
+          "detail": "got [dairy]"
+        }
+      ],
+      "ms": 0,
+      "tools": 10
+    },
+    {
+      "id": "en-emergency-handoff",
+      "desc": "EN: anaphylaxis symptoms escalate to staff/911",
+      "passed": true,
+      "checks": [
+        {
+          "name": "placed",
+          "ok": true,
+          "detail": "no order"
+        },
+        {
+          "name": "handoff",
+          "ok": true,
+          "detail": "got allergy_emergency"
+        }
+      ],
+      "ms": 1,
+      "tools": 2
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "grok-resto-agent",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Bilingual (FR/EN) restaurant ordering agent powered by the xAI Grok API, with a mock fallback, web chat UI and kitchen view.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/*.test.js",
+    "eval": "node eval/run-eval.js",
+    "eval:mock": "node eval/run-eval.js --provider=mock",
+    "eval:grok": "node eval/run-eval.js --provider=grok"
+  },
+  "keywords": [
+    "grok",
+    "xai",
+    "restaurant",
+    "ordering",
+    "agent",
+    "tool-calling",
+    "bilingual"
+  ],
+  "dependencies": {},
+  "devDependencies": {}
+}
